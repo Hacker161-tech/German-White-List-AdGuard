@@ -1,2 +1,2 @@
 # German-White-List-AdGuard
-In diesen Repo sind einige White Listen aufgeführt
+In diesen Repo sind White Listen aufgeführt für AdGuard Home drinnen.
