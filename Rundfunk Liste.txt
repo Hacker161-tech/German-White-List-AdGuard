@@ -1,0 +1,19 @@
+! Title: ARD Senderliste
+! Description: Offizielle URLs der ARD-Sender und Portale
+! Expires: 7 days
+
+||tagesschau.de^
+||br.de^
+||hr.de^
+||ndr.de^
+||mdr.de^
+||rbb-online.de^
+||swr.de^
+||sr.de^
+||wdr.de^
+||sportschau.de^
+||phoenix.de^
+||kika.de^
+||arte.tv^
+||3sat.de^
+||ardsounds.de^
