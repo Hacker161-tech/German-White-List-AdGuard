@@ -1,0 +1,26 @@
+! Beispiele:
+! ||example.org^:Zugriff auf die Domain example.org und alle ihre Subdomains sperren;
+! @@||example.org^:Zugriff auf die Domain example.org und alle ihre Subdomains entsperren;
+! 127.0.0.1 example.org:Adresse 127.0.0.1 für die Domain example.org zurückgeben (aber nicht für ihre Subdomains);
+! Hier steht ein Kommentar.:nur ein Kommentar;
+! Auch ein Kommentar.:nur ein Kommentar;
+! /REGEX/:Zugriff auf die Domains sperren, die dem angegebenen regulären Ausdruck entsprechen.
+
+||temu.com^
+||temu.com.*^
+||temu.de^
+||kuajingbeizi.com^
+||shein.com^
+||shein.com.*^
+||sheingroup.com^
+||aliexpress.com^
+||aliexpress.de^
+||alicdn.com^
+||alibaba.com^
+||alibabagroup.com^
+||alibabausercontent.com^
+||aliexpress.com^
+||aliexpress.ru^
+||alicdn.com^
+||alipay.com^
+||alipayobjects.com^
